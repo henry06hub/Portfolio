@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD SOHAG MIA | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="bg-animated">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+</div>
+<canvas id="particles"></canvas>
+
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <a href="#" class="logo">SOHAG<span>.dev</span></a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="greeting">👋 Hello, I'm</p>
+    <h1 class="name">MD SOHAG MIA</h1>
+    <h2 class="typed-text">
+      I'm a <span id="typewriter"></span><span class="cursor-blink">|</span>
+    </h2>
+    <p class="hero-desc">
+      Student of Computer Science & Technology at Magura Polytechnic Institute.
+      Passionate about programming, cybersecurity, and building beautiful digital experiences.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-primary">Hire Me <i class="fas fa-arrow-right"></i></a>
+      <a href="#skills" class="btn btn-outline">View Skills</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/henry06hub" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/primesohag/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/UltraCoreX3D" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/8801859229581" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <div class="img-glow"></div>
+    <div class="img-box">
+      <img src="profile.jpg" alt="MD SOHAG MIA">
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section">
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="about-container glass">
+    <div class="about-text">
+      <h3>Who am I?</h3>
+      <p>
+        I'm <strong>MD SOHAG MIA</strong>, a 4th semester student of 
+        <strong>Computer Science & Technology</strong> at 
+        <strong>Magura Polytechnic Institute</strong>. I love exploring 
+        programming, cybersecurity, and crafting modern applications.
+      </p>
+      <p>
+        From Java to Python, from ethical hacking to Flutter apps — I'm on 
+        a mission to become a skilled software engineer and cybersecurity specialist.
+      </p>
+      <div class="info-grid">
+        <div class="info-item"><i class="fas fa-user"></i> MD SOHAG MIA</div>
+        <div class="info-item"><i class="fas fa-graduation-cap"></i> CST, 4th Semester</div>
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i> Magura, Bangladesh</div>
+        <div class="info-item"><i class="fas fa-envelope"></i> sohag@email.com</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section">
+  <h2 class="section-title">My <span>Skills</span></h2>
+
+  <div class="skills-category glass">
+    <h3><i class="fas fa-code"></i> Programming & Development</h3>
+    <div class="skill-list">
+      <div class="skill-card">
+        <i class="fab fa-java"></i>
+        <h4>Java</h4>
+        <p>Learning / Practicing</p>
+      </div>
+      <div class="skill-card">
+        <i class="fab fa-python"></i>
+        <h4>Python</h4>
+        <p>Learning</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-mobile-alt"></i>
+        <h4>Flutter & Dart</h4>
+        <p>Basic Project Experience</p>
+      </div>
+      <div class="skill-card">
+        <i class="fab fa-html5"></i>
+        <h4>HTML, CSS, JS</h4>
+        <p>To Learn / Verify</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="skills-category glass">
+    <h3><i class="fas fa-shield-halved"></i> Cybersecurity & IT</h3>
+    <div class="skill-list">
+      <div class="skill-card"><i class="fab fa-linux"></i><h4>Linux / Kali</h4><p>Learning</p></div>
+      <div class="skill-card"><i class="fas fa-network-wired"></i><h4>Networking</h4><p>Learning</p></div>
+      <div class="skill-card"><i class="fas fa-user-secret"></i><h4>Ethical Hacking</h4><p>Learning</p></div>
+      <div class="skill-card"><i class="fab fa-git-alt"></i><h4>Git & GitHub</h4><p>Exploring</p></div>
+      <div class="skill-card"><i class="fas fa-sitemap"></i><h4>DSA</h4><p>Practicing</p></div>
+      <div class="skill-card"><i class="fas fa-lock"></i><h4>Cybersecurity</h4><p>Learning</p></div>
+    </div>
+  </div>
+
+  <div class="skills-category glass">
+    <h3><i class="fas fa-star"></i> Other Skills</h3>
+    <div class="other-skills">
+      <span>💻 Computer Fundamentals</span>
+      <span>🧠 Problem Solving</span>
+      <span>🎨 Basic UI / App Dev</span>
+      <span>🔍 Technical Research</span>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" class="section">
+  <h2 class="section-title">Edu<span>cation</span></h2>
+  <div class="timeline">
+    <div class="timeline-item glass">
+      <div class="timeline-dot"></div>
+      <h3>Diploma in Computer Science & Technology</h3>
+      <p class="institute">Magura Polytechnic Institute</p>
+      <p class="period">📅 4th Semester — Present</p>
+      <p>Focusing on programming fundamentals, networking, database, and cybersecurity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+  <h2 class="section-title">Get In <span>Touch</span></h2>
+  <div class="contact-container glass">
+    <div class="contact-info">
+      <h3>Let's talk 🚀</h3>
+      <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+      <div class="contact-item"><i class="fas fa-envelope"></i> sohag@email.com</div>
+      <div class="contact-item"><i class="fas fa-phone"></i> +880 1859-229581</div>
+      <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Magura, Bangladesh</div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <strong>MD SOHAG MIA</strong> — Designed with ❤️ & passion.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
